@@ -1,0 +1,8 @@
+{
+  "name": "BChat",
+  "description": "A secure, modern chat application featuring 'Love' AI, an encouraging assistant that provides biblical wisdom and support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
